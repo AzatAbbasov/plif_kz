@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="bg_gray">#F6F6FA</color>
+    <color name="card_image_bg">#F2F1F8</color>
+    <color name="purple_primary">#6C3CE9</color>
+    <color name="purple_dark">#5228C4</color>
+    <color name="purple_soft">#EFEAFA</color>
+    <color name="text_dark">#18181B</color>
+    <color name="text_gray">#71717A</color>
+    <color name="pilf_orange">#F59E0B</color>
+
+    <color name="pilf_blue">@color/purple_primary</color>
+    <color name="pilf_blue_dark">@color/purple_dark</color>
+</resources>

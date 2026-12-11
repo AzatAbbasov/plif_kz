@@ -1,0 +1,20 @@
+
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.FinalProject" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#6845D8</item>
+        <item name="colorSecondary">#6845D8</item>
+        <item name="android:statusBarColor">#6845D8</item>
+        <item name="android:navigationBarColor">#6845D8</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowBackground">#6845D8</item>
+
+        <item name="android:windowSplashScreenBackground">#6845D8</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="android:windowSplashScreenAnimationDuration">500</item>
+    </style>
+
+    <style name="Theme.FinalProject" parent="Base.Theme.FinalProject" />
+
+</resources>
